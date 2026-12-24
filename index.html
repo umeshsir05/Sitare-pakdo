@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="hi-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Jugnu Arcade - Advance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="left-group">
+        <button id="menuBtn" class="icon-btn" aria-label="Menu kholein">☰</button>
+        <h2 id="gameTitle">Jugnu ki Raat</h2>
+      </div>
+      <div class="stats">
+        <span id="stat1">Boondein: 0</span>
+        <span id="stat2">Roshni: 100%</span>
+      </div>
+    </header>
+
+    <!-- Energy / Health Bar -->
+    <div class="bar-wrap" id="barWrap">
+      <div class="bar-fill" id="barFill"></div>
+    </div>
+
+    <!-- Hamburger Sidebar Menu -->
+    <div id="overlay" class="overlay hidden"></div>
+    <aside id="drawer" class="drawer">
+      <div class="drawer-head">
+        <h3>Game Menu</h3>
+        <button id="closeMenu" class="icon-btn" aria-label="Menu band karein">✕</button>
+      </div>
+      
+      <nav class="menu-list">
+        <button class="menu-item active" data-game="jugnu">
+          <span>✨ Jugnu ki Raat</span>
+          <small>Best: <b id="bestJugnuMenu">0</b></small>
+        </button>
+        <button class="menu-item" data-game="sitare">
+          <span>⭐ Sitare Pakdo</span>
+          <small>Best: <b id="bestSitareMenu">0</b></small>
+        </button>
+      </nav>
+
+      <div class="drawer-footer">
+        <div class="theme-row">
+          <span>Dark Mode</span>
+          <label class="switch">
+            <input type="checkbox" id="themeToggle" checked>
+            <span class="slider"></span>
+          </label>
+        </div>
+        <button id="resetBtn" class="secondary-btn">Scores Reset Karein</button>
+      </div>
+    </aside>
+
+    <!-- Game Canvas Container -->
+    <main id="box">
+      <canvas id="c" aria-label="Game maidan"></canvas>
+      
+      <!-- Start / Game Over Overlay -->
+      <div id="msg">
+        <h1 id="t">Jugnu ki Raat</h1>
+        <p id="d">Screen dabaye rakho: jugnu chamkega aur ungli ki taraf udega. Os ki boondein aur Golden Shield khao. Chamgadad paas aaye to ungli utha lo!</p>
+        <div class="controls-hint" id="hint">Keyboard: Arrow keys / Touch & Drag</div>
+        <button id="go" class="primary-btn">Khelo</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
